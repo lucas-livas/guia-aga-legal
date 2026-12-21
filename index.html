@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade e Termos de Uso — Guia AGA de Bolso</title>
+  <style>
+    :root {
+      --primary: #0D47A1;
+      --primary-light: #E6F2F5;
+      --accent: #1565C0;
+      --text: #1E293B;
+      --muted: #475569;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --warn-bg: #FEF3C7;
+      --warn-border: #F59E0B;
+      --warn-text: #92400E;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #FFFFFF;
+      padding: 40px 20px 32px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 0.98rem;
+      opacity: 0.92;
+    }
+
+    .nav-bar {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 12px 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-bar a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .nav-bar a:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 28px auto 60px;
+      padding: 0 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 30px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 1.45rem;
+      border-left: 4px solid var(--primary);
+      padding-left: 12px;
+      scroll-margin-top: 76px;
+    }
+
+    h3 {
+      color: #0F172A;
+      font-size: 1.08rem;
+      margin-top: 22px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: var(--primary-light);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    .warning-box {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    .warning-box strong {
+      color: #78350F;
+    }
+
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      padding: 24px 16px 40px;
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px 18px;
+      }
+      header h1 {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Guia AGA de Bolso</h1>
+    <p>Política de Privacidade, Termos de Uso e Isenção de Responsabilidade Clínica</p>
+  </header>
+
+  <nav class="nav-bar" aria-label="Navegação do documento">
+    <a href="#privacidade">Política de Privacidade</a>
+    <a href="#termos">Termos de Uso</a>
+    <a href="#isencao-clinica">Isenção Clínica</a>
+    <a href="#contato">Contato e Exclusão de Dados</a>
+  </nav>
+
+  <main>
+    <!-- ========================================================= -->
+    <!-- SEÇÃO 1: POLÍTICA DE PRIVACIDADE                          -->
+    <!-- ========================================================= -->
+    <section class="card" id="privacidade">
+      <h2>1. Política de Privacidade</h2>
+      <p class="meta">
+        <strong>Última atualização:</strong> 16 de dezembro de 2026 &bull;
+        <strong>Responsável:</strong> Lucas Adriano de Sousa Ramalho
+      </p>
+
+      <p>
+        Esta Política de Privacidade descreve como o aplicativo móvel <strong>Guia AGA de Bolso</strong>
+        trata informações em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong>
+        e com as diretrizes das lojas Google Play e Apple App Store.
+      </p>
+
+      <div class="highlight-box">
+        <strong>Resumo essencial (Arquitetura Offline-First):</strong> Todos os prontuários de pacientes,
+        anamneses, listas de medicamentos, escalas clínicas aplicadas e evoluções fisioterapêuticas
+        ficam armazenados <strong>exclusivamente no banco de dados local (SQLite) do seu dispositivo</strong>.
+        O desenvolvedor não coleta, não acessa, não armazena em nuvem e não compartilha dados clínicos de pacientes.
+      </div>
+
+      <h3>1.1 Dados armazenados exclusivamente no dispositivo</h3>
+      <p>Para viabilizar o uso sem internet em clínicas, hospitais, ILPIs e atendimentos domiciliares, os seguintes registros permanecem restritos ao armazenamento interno do aparelho:</p>
+      <ul>
+        <li><strong>Fichas de pacientes:</strong> identificação sociodemográfica, anamnese, comorbidades, aspectos de movimento/comunicação, metas terapêuticas e lista simplificada de medicamentos em uso.</li>
+        <li><strong>Avaliações e evoluções clínicas:</strong> respostas e pontuações das escalas da Avaliação Geriátrica Ampla (AGA), notas do avaliador e registros cronológicos de sessões.</li>
+        <li><strong>Lixeira local:</strong> registros excluídos permanecem em quarentena local por até 90 dias para possibilitar restauração acidental, sendo removidos definitivamente após esse prazo ou imediatamente mediante exclusão manual.</li>
+        <li><strong>Preferências do aplicativo:</strong> tema visual escolhido, confirmação de leitura dos termos e contadores locais de intervalo de envio da Central de Atendimento (gravados via <em>SharedPreferences</em>).</li>
+      </ul>
+
+      <h3>1.2 Exportação e compartilhamento de relatórios em PDF</h3>
+      <p>
+        Os laudos individuais, laudos avulsos e prontuários consolidados em formato PDF são gerados localmente no próprio aparelho.
+        Nenhum arquivo é enviado automaticamente pela internet; o compartilhamento ou impressão ocorre somente quando o profissional
+        aciona voluntariamente o seletor nativo do sistema operacional.
+      </p>
+
+      <h3>1.3 Central de Atendimento (uso opcional com internet)</h3>
+      <p>
+        A tela <strong>Central de Atendimento</strong> permite enviar voluntariamente dúvidas, relatos de erro ou sugestões.
+        Ao clicar em <em>Enviar Mensagem</em>, os seguintes dados são transmitidos via conexão criptografada (HTTPS) para uma planilha
+        de suporte administrada pelo desenvolvedor via Google Apps Script / Google Sheets e notificação por e-mail:
+      </p>
+      <ul>
+        <li>Categoria da solicitação (Dúvida, Reclamação/Erro ou Sugestão) e área/tela do aplicativo;</li>
+        <li>Nome informado (opcional) e endereço de e-mail para retorno (obrigatório em dúvidas/reclamações e opcional em sugestões);</li>
+        <li>Texto da mensagem enviada pelo usuário;</li>
+        <li>Versão do aplicativo, sistema operacional (Android/iOS) e um <strong>identificador anônimo aleatório de instalação</strong>, utilizado exclusivamente para prevenção de spam e limitação de envios abusivos.</li>
+      </ul>
+
+      <div class="warning-box">
+        <strong>Proibição de dados de pacientes no suporte:</strong> O usuário compromete-se a <strong>não inserir nomes completos, documentos, fotos ou quaisquer dados clínicos identificáveis de pacientes</strong> nas mensagens enviadas à Central de Atendimento.
+      </div>
+
+      <h3>1.4 Serviços de terceiros e publicidade</h3>
+      <p>
+        A versão atual do Guia AGA de Bolso opera com anúncios desativados por padrão. Caso versões futuras habilitem a exibição de publicidade
+        (por exemplo, via Google AdMob), o provedor de anúncios poderá coletar identificadores de publicidade do dispositivo e dados de diagnóstico,
+        observando o consentimento prévio exigido pelo sistema operacional e a política de privacidade do respectivo fornecedor.
+      </p>
+
+      <h3>1.5 Responsabilidade do profissional sob a LGPD</h3>
+      <p>
+        Como os prontuários são mantidos unicamente no dispositivo sob controle direto do profissional ou estudante de saúde, este atua como
+        <strong>Controlador</strong> dos dados pessoais e sensíveis inseridos, cabendo-lhe:
+      </p>
+      <ul>
+        <li>Obter base legal e consentimento adequados junto ao paciente ou responsável legal antes do registro;</li>
+        <li>Proteger o acesso ao dispositivo mediante senha, biometria e boas práticas de segurança;</li>
+        <li>Adotar cautela ao exportar, imprimir ou enviar arquivos PDF por aplicativos de mensagens ou e-mail.</li>
+      </ul>
+
+      <h3>1.6 Retenção, controle e exclusão de dados</h3>
+      <ul>
+        <li><strong>Dados locais no aparelho:</strong> podem ser editados ou apagados permanentemente a qualquer momento dentro do aplicativo (incluindo esvaziamento da Lixeira) ou mediante desinstalação / limpeza de dados do app nas configurações do sistema.</li>
+        <li><strong>Mensagens enviadas à Central de Atendimento:</strong> são mantidas apenas pelo tempo necessário para suporte e melhoria do aplicativo. Você pode solicitar acesso, correção ou exclusão definitiva de qualquer chamado enviado entrando em contato pelo e-mail indicado na Seção 4.</li>
+      </ul>
+
+      <h3>1.7 Público-alvo e menores de idade</h3>
+      <p>
+        O Guia AGA de Bolso destina-se exclusivamente a adultos — profissionais de saúde e acadêmicos da área da saúde — e não é direcionado a crianças ou adolescentes.
+      </p>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SEÇÃO 2: TERMOS DE USO                                    -->
+    <!-- ========================================================= -->
+    <section class="card" id="termos">
+      <h2>2. Termos de Uso</h2>
+      <p>
+        Ao instalar, acessar ou utilizar o aplicativo <strong>Guia AGA de Bolso</strong>, você declara que leu, compreendeu e concorda
+        integralmente com estes Termos de Uso e com a Política de Privacidade acima.
+      </p>
+
+      <h3>2.1 Finalidade e licença de uso</h3>
+      <p>
+        O Guia AGA de Bolso é disponibilizado como uma ferramenta digital de apoio operacional e acadêmico para organização de prontuários
+        fisioterapêuticos e aplicação estruturada de escalas da Avaliação Geriátrica Ampla (AGA). Concede-se ao usuário uma licença pessoal,
+        não exclusiva, intransferível e revogável para utilização do aplicativo em dispositivos compatíveis.
+      </p>
+
+      <h3>2.2 Restrições de uso</h3>
+      <p>Não é permitido:</p>
+      <ul>
+        <li>Descompilar, realizar engenharia reversa, redistribuir ou comercializar o código-fonte ou a marca do aplicativo sem autorização prévia por escrito;</li>
+        <li>Utilizar a Central de Atendimento para envio de spam, conteúdo ilícito, testes automatizados abusivos ou dados identificáveis de terceiros;</li>
+        <li>Empregar o aplicativo como único fundamento para decisões clínicas, diagnósticos médicos ou prescrições terapêuticas/farmacológicas.</li>
+      </ul>
+
+      <h3>2.3 Registro simplificado de medicamentos</h3>
+      <p>
+        A seção de medicamentos da ficha do paciente tem caráter <strong>estritamente descritivo e informativo</strong>, limitando-se ao registro
+        do nome, miligramagem, horários, frequência de aplicação e anotações livres relatadas pelo paciente ou cuidador. O aplicativo não fornece
+        bulário, indicações, posologias recomendadas, interações medicamentosas ou contraindicações, não devendo ser utilizado como guia farmacológico ou prescritivo.
+      </p>
+
+      <h3>2.4 Propriedade intelectual e referências científicas</h3>
+      <p>
+        A interface, o código-fonte e a identidade visual do <strong>Guia AGA de Bolso</strong> pertencem ao seu desenvolvedor.
+        Os instrumentos clínicos e escalas padronizadas citados no aplicativo pertencem aos seus respectivos autores, instituições e
+        detentores de direitos autorais, sendo devidamente referenciados na seção <em>Guias &amp; Referências</em> do aplicativo.
+      </p>
+
+      <h3>2.5 Atualizações e disponibilidade</h3>
+      <p>
+        O aplicativo é fornecido "no estado em que se encontra" (<em>as is</em>). O desenvolvedor pode lançar atualizações para corrigir falhas,
+        aprimorar escalas ou adequar requisitos legais e das lojas de aplicativos, podendo modificar ou descontinuar funcionalidades mediante atualização
+        destes termos.
+      </p>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SEÇÃO 3: ISENÇÃO DE RESPONSABILIDADE CLÍNICA              -->
+    <!-- ========================================================= -->
+    <section class="card" id="isencao-clinica">
+      <h2>3. Isenção de Responsabilidade Clínica</h2>
+
+      <div class="warning-box">
+        <strong>Aviso Importante aos Profissionais e Estudantes de Saúde:</strong>
+        O Guia AGA de Bolso é uma ferramenta de <strong>apoio operacional e educacional</strong>. Ele <strong>não realiza diagnóstico médico ou fisioterapêutico autônomo</strong>,
+        não prescreve tratamentos ou medicamentos e <strong>não substitui a avaliação presencial, o raciocínio clínico e a responsabilidade técnica</strong>
+        do profissional habilitado.
+      </div>
+
+      <ul>
+        <li><strong>Enquadramento de uso:</strong> Os cálculos de escores, classificações e pontos de corte exibidos reproduzem critérios descritos na literatura científica citada em cada instrumento e servem apenas como auxílio à triagem e ao acompanhamento longitudinal.</li>
+        <li><strong>Conferência obrigatória:</strong> O profissional deve conferir todos os valores inseridos, interpretar os resultados à luz do quadro clínico global do paciente e consultar a literatura primária ou equipe multiprofissional sempre que necessário.</li>
+        <li><strong>Estudantes em formação:</strong> O uso do aplicativo por graduandos ou estagiários em ambiente clínico deve ocorrer sempre sob supervisão de preceptor ou profissional legalmente habilitado.</li>
+        <li><strong>Limitação de responsabilidade:</strong> O desenvolvedor não se responsabiliza por condutas clínicas adotadas com base exclusiva nos resultados exibidos, nem por perda de dados decorrente de falha física, furto, formatação ou desinstalação do dispositivo do usuário.</li>
+      </ul>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SEÇÃO 4: CONTATO                                          -->
+    <!-- ========================================================= -->
+    <section class="card" id="contato">
+      <h2>4. Contato e Solicitações de Privacidade</h2>
+      <p>
+        Em caso de dúvidas sobre esta Política de Privacidade, Termos de Uso, direitos previstos na LGPD ou solicitações relacionadas à
+        Central de Atendimento, entre em contato pelo canal oficial:
+      </p>
+      <ul>
+        <li><strong>Desenvolvedor responsável:</strong> Lucas Adriano de Sousa Ramalho</li>
+        <li><strong>E-mail de contato:</strong> <a href="mailto:lucas360ghast@gmail.com">lucas360ghast@gmail.com</a></li>
+        <li><strong>Canal no aplicativo:</strong> Menu Lateral &gt; <em>Central de Atendimento</em></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Guia AGA de Bolso &mdash; Todos os direitos reservados.
+  </footer>
+</body>
+</html>
